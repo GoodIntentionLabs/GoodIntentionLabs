@@ -1,3 +1,3 @@
 Good Intention Labs crée **sōnow**, **TableNow** et **PlayBricks**.
 
-Tout est ici : https://github.com/good-intention-labs-studio
+https://heysonow.com · https://tablenow.io · https://playbricks.app
